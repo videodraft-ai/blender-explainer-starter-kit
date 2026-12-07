@@ -1,0 +1,28 @@
+{
+  "kind": "text",
+  "clipIds": [
+    "REPLACE_WITH_CAPTION_CLIP_ID"
+  ],
+  "style": "custom",
+  "fontName": "Helvetica Neue",
+  "fontWeight": 600,
+  "fontSize": 48,
+  "alignment": "center",
+  "color": "#F8F7F2",
+  "borderColor": "#20242B",
+  "borderWidth": 2,
+  "textShadow": "0px 2px 6px rgba(18,21,26,0.72)",
+  "animation": "none",
+  "transform": {
+    "centerX": 0.5,
+    "centerY": 0.8,
+    "width": 0.84,
+    "height": 0.10
+  },
+  "backgroundColor": "#00000000",
+  "backgroundPadding": 0,
+  "backgroundBorderWidth": 0,
+  "wrapWidth": 0,
+  "letterSpacing": 0,
+  "lineHeight": 1.08
+}

@@ -1,0 +1,5 @@
+shot_id,first_frame,last_frame,callout,visible_action,camera,contact_to_verify,technique
+S01,1,84,How does a pop-up book rise?,The book starts open and both paper panels emerge,Three-quarter opening push,Spine remains on the table,Blender geometry
+S02,85,188,The pages pull two glued tabs,The covers spread and the glued tabs translate,Side detail,Yellow tabs stay registered to panel bases,Blender geometry
+S03,189,279,The joined fold stands up,The two panels unfold into a tent,Low near-frontal,Panel tips stay joined at central crease,Blender geometry
+S04,280,360,Flat paper becomes a 3D shape,The open spread shows its final volume,Wide three-quarter reveal,Page undersides stay above the table,Blender geometry

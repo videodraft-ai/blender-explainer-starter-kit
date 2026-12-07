@@ -1,0 +1,156 @@
+{
+  "actions": [
+    {
+      "kind": "place",
+      "assetId": "OPENING_MEDIA_ID",
+      "atFrame": 0,
+      "durationFrames": 84,
+      "as": "opening"
+    },
+    {
+      "kind": "place",
+      "assetId": "TABS_MEDIA_ID",
+      "atFrame": 84,
+      "durationFrames": 104,
+      "as": "tabs"
+    },
+    {
+      "kind": "place",
+      "assetId": "FOLD_MEDIA_ID",
+      "atFrame": 188,
+      "durationFrames": 91,
+      "as": "fold"
+    },
+    {
+      "kind": "place",
+      "assetId": "REVEAL_MEDIA_ID",
+      "atFrame": 279,
+      "durationFrames": 81,
+      "as": "reveal"
+    },
+    {
+      "kind": "place",
+      "assetId": "FOLEY_MEDIA_ID",
+      "atFrame": 0,
+      "durationFrames": 360,
+      "as": "paper_foley"
+    },
+    {
+      "kind": "titles",
+      "entries": [
+        {
+          "content": "How does a\npop-up book rise?",
+          "startFrame": 0,
+          "endFrame": 84,
+          "textCase": "none",
+          "style": "custom",
+          "fontName": "Helvetica Neue",
+          "fontWeight": 600,
+          "fontSize": 48,
+          "alignment": "center",
+          "color": "#F8F7F2",
+          "borderColor": "#20242B",
+          "borderWidth": 2,
+          "textShadow": "0px 2px 6px rgba(18,21,26,0.72)",
+          "animation": "none",
+          "transform": {
+            "centerX": 0.5,
+            "centerY": 0.8,
+            "width": 0.84,
+            "height": 0.1
+          },
+          "backgroundColor": "#00000000",
+          "backgroundPadding": 0,
+          "backgroundBorderWidth": 0,
+          "wrapWidth": 0,
+          "letterSpacing": 0,
+          "lineHeight": 1.08
+        },
+        {
+          "content": "The pages pull\ntwo glued tabs",
+          "startFrame": 84,
+          "endFrame": 188,
+          "textCase": "none",
+          "style": "custom",
+          "fontName": "Helvetica Neue",
+          "fontWeight": 600,
+          "fontSize": 48,
+          "alignment": "center",
+          "color": "#F8F7F2",
+          "borderColor": "#20242B",
+          "borderWidth": 2,
+          "textShadow": "0px 2px 6px rgba(18,21,26,0.72)",
+          "animation": "none",
+          "transform": {
+            "centerX": 0.5,
+            "centerY": 0.8,
+            "width": 0.84,
+            "height": 0.1
+          },
+          "backgroundColor": "#00000000",
+          "backgroundPadding": 0,
+          "backgroundBorderWidth": 0,
+          "wrapWidth": 0,
+          "letterSpacing": 0,
+          "lineHeight": 1.08
+        },
+        {
+          "content": "The joined fold\nstands up",
+          "startFrame": 188,
+          "endFrame": 279,
+          "textCase": "none",
+          "style": "custom",
+          "fontName": "Helvetica Neue",
+          "fontWeight": 600,
+          "fontSize": 48,
+          "alignment": "center",
+          "color": "#F8F7F2",
+          "borderColor": "#20242B",
+          "borderWidth": 2,
+          "textShadow": "0px 2px 6px rgba(18,21,26,0.72)",
+          "animation": "none",
+          "transform": {
+            "centerX": 0.5,
+            "centerY": 0.8,
+            "width": 0.84,
+            "height": 0.1
+          },
+          "backgroundColor": "#00000000",
+          "backgroundPadding": 0,
+          "backgroundBorderWidth": 0,
+          "wrapWidth": 0,
+          "letterSpacing": 0,
+          "lineHeight": 1.08
+        },
+        {
+          "content": "Flat paper becomes\na 3D shape",
+          "startFrame": 279,
+          "endFrame": 360,
+          "textCase": "none",
+          "style": "custom",
+          "fontName": "Helvetica Neue",
+          "fontWeight": 600,
+          "fontSize": 48,
+          "alignment": "center",
+          "color": "#F8F7F2",
+          "borderColor": "#20242B",
+          "borderWidth": 2,
+          "textShadow": "0px 2px 6px rgba(18,21,26,0.72)",
+          "animation": "none",
+          "transform": {
+            "centerX": 0.5,
+            "centerY": 0.8,
+            "width": 0.84,
+            "height": 0.1
+          },
+          "backgroundColor": "#00000000",
+          "backgroundPadding": 0,
+          "backgroundBorderWidth": 0,
+          "wrapWidth": 0,
+          "letterSpacing": 0,
+          "lineHeight": 1.08
+        }
+      ]
+    }
+  ]
+}

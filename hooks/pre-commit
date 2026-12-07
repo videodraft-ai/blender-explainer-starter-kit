@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+"""Block staged production media and staged files over 1 MB."""
+import argparse
+import os
+from pathlib import PurePosixPath
+import subprocess
+
+MEDIA = {
+    ".aac", ".aif", ".aiff", ".apng", ".avif", ".blend", ".exr", ".flac", ".gif",
+    ".jpeg", ".jpg", ".m4a", ".m4v", ".mkv", ".mov", ".mp3", ".mp4", ".ogg",
+    ".png", ".tif", ".tiff", ".wav", ".webm", ".webp",
+}
+LIMIT = 1_000_000
+
+
+def git(*arguments):
+    return subprocess.check_output(["git", *arguments])
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.parse_args()
+    paths = git("diff", "--cached", "--name-only", "--diff-filter=ACMR", "-z")
+    violations = []
+    for raw in filter(None, paths.split(b"\0")):
+        name = os.fsdecode(raw)
+        path = PurePosixPath(name)
+        size = int(git("cat-file", "-s", f":{name}"))
+        if path.suffix.lower() in MEDIA or "media" in path.parts or size > LIMIT:
+            violations.append(f"{name!r} ({size:,} bytes)")
+    if violations:
+        cli.exit(1, "Keep these staged assets in project storage:\n" + "\n".join(violations) + "\n")
+
+
+if __name__ == "__main__":
+    main()
